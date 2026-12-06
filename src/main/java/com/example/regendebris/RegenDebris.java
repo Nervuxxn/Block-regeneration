@@ -176,7 +176,7 @@ public class RegenDebris extends JavaPlugin implements Listener {
         } else if (slot == 50) {
             Bukkit.getScheduler().runTask(this, () -> openMenu(p, menu.page + 1));
         } else if (slot == 49) {
-            Bukkit.getScheduler().runTask(this, p::closeInventory);
+            Bukkit.getScheduler().runTask(this, () -> p.closeInventory());
         }
     }
 

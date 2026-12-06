@@ -1,0 +1,10 @@
+# Only this player can use the menu, place and unmark regenerating blocks.
+owner-name: xnervuv
+# Optional but more secure: put the owner's UUID here. If set, it is checked instead of the name.
+owner-uuid: ""
+
+# true  = breaking a regenerating block drops its normal items (infinite farm)
+# false = it regenerates but drops nothing
+drops: true
+
+blocks: []

@@ -1,0 +1,9 @@
+name: RegenDebris
+version: 2.0
+main: com.example.regendebris.RegenDebris
+api-version: "26.3"
+commands:
+  regen:
+    description: Open the regenerating block menu (owner only)
+    usage: /regen [mark|unmark]
+    aliases: [regendebris]
